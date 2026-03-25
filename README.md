@@ -1,46 +1,92 @@
-# Getting Started with Create React App
+# Workforce Management Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React (TypeScript) single-page app for viewing workforce metrics, browsing employees, and managing tasks with search, filters, and client-side state.
 
-## Available Scripts
+## Tech stack
 
-In the project directory, you can run:
+- **React 19** with **TypeScript**
+- **Create React App** (`react-scripts` 5)
+- **React Router** 7 (`BrowserRouter`, nested routes)
+- **Context API** + **`useReducer`** for global state
+- **CSS** (component-scoped stylesheets, responsive layout)
 
-### `npm start`
+## Prerequisites
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- **Node.js** 18+ (LTS recommended)
+- **npm** 9+
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Setup
 
-### `npm test`
+```bash
+cd workforce-dashboard
+npm install
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Run locally
 
-### `npm run build`
+```bash
+npm start
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Opens [http://localhost:3000](http://localhost:3000) (or the next free port). The app redirects `/` to `/dashboard`.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Build
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm run build
+```
 
-### `npm run eject`
+Outputs an optimized bundle under `build/`.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Tests
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm test
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Runs CRA’s Jest + React Testing Library runner in watch mode.
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## Features
 
-## Learn More
+| Area | Behavior |
+|------|----------|
+| **Dashboard** (`/dashboard`) | Total employees; active / completed / pending task counts; bar chart by status; upcoming and recent tasks (open items by nearest due date, then completed by due date). |
+| **Employees** (`/employees`) | List with name, role, status, task count; debounced name search; detail at `/employees/:id` with profile and assigned tasks. |
+| **Tasks** (`/tasks`) | Full CRUD (add / edit / delete), inline status updates; debounced **title** search; combined filters (status, priority, assignee); detail at `/tasks/:id`. |
+| **Routing** | `NavBar` with active section for nested routes (e.g. `/employees/3` highlights Employees). Unknown URLs → **404** page. |
+| **Data** | Simulated API in `src/services/api.ts` (async delay, loading/error handling). |
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Bonus features (optional)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+| Feature | What it does |
+|---|---|
+| **Role-based access (Admin vs Employee)** | Admin can manage all tasks and see full employee/task filters. Employee can only view their own profile + tasks; edit/delete are disabled and task status changes are limited to assigned tasks. |
+| **Theme switcher (Light/Dark)** | Toggle in `NavBar` via Context; persisted in local storage. |
+| **Notifications** | Toast-style notifications shown for task add/update/delete and UI events. |
+| **Activity logs** | Dashboard shows “Recent actions” sourced from the global activity log. |
+| **localStorage persistence** | Employees/tasks/role/theme are cached so refreshes don’t immediately reset the demo. |
+
+## Documentation
+
+- **[ARCHITECTURE_OVERVIEW.md](./ARCHITECTURE_OVERVIEW.md)** — folder layout, component hierarchy, separation of concerns.
+- **[STATE_MANAGEMENT_APPROACH.md](./STATE_MANAGEMENT_APPROACH.md)** — why Context + `useReducer`, how data flows, local persistence.
+- **[TECHNICAL_DECISIONS.md](./TECHNICAL_DECISIONS.md)** — libraries, API approach, optimizations, trade-offs, and bonus feature rationale.
+- **[ARCHITECTURE.md](./ARCHITECTURE.md)** — combined reference (kept for convenience).
+
+## Project layout (summary)
+
+```
+src/
+  components/     # Reusable UI (dashboard, employees, tasks, common)
+  context/        # AppProvider + reducer
+  hooks/          # useAppContext, useDebounce, useEmployees, useTasks
+  pages/          # Route-level screens
+  routes/         # Route table
+  services/       # Data fetching (mock API)
+  styles/         # Shared layout (e.g. message pages)
+  types/          # Shared TypeScript types
+```
+
+## License
+
+Private / educational use unless otherwise specified.

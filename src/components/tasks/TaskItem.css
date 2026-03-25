@@ -1,0 +1,177 @@
+.task-item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 5px 18px rgba(9, 30, 66, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 0 auto 1rem;
+  width: 100%;
+  max-width: 960px;
+  box-sizing: border-box;
+  border: 1px solid rgba(33, 37, 41, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(9, 30, 66, 0.12);
+}
+
+.task-info {
+  flex: 1;
+  padding-right: 0.75rem;
+}
+
+.task-info h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.35rem;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  color: #1f2a43;
+}
+
+.task-info h3 a {
+  color: #1f2a43;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.task-info h3 a:hover {
+  color: #285cff;
+}
+
+
+.task-info h3 a:hover {
+  text-decoration: underline;
+}
+
+.task-info p {
+  margin: 0 0 0.5rem 0;
+  color: #666;
+}
+
+.task-meta {
+  display: flex;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  align-items: center;
+  background: #f8faff;
+  border: 1px solid rgba(78, 104, 255, 0.15);
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+}
+
+.task-meta span {
+  font-size: 0.77rem;
+  color: #536080;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 0.23rem 0.45rem;
+  font-weight: 600;
+}
+
+
+.priority {
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.priority.low {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.priority.medium {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.priority.high {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.task-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 120px;
+  align-items: flex-end;
+}
+
+@media (max-width: 840px) {
+  .task-item {
+    flex-direction: column;
+  }
+
+  .task-actions {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .task-actions button,
+  .task-actions select {
+    width: auto;
+    flex: 1 1 auto;
+  }
+}
+
+.task-actions select {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.task-actions select:focus-visible {
+  outline: 3px solid rgba(78, 104, 255, 0.8);
+  outline-offset: 2px;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #17a2b8;
+}
+
+.edit-btn:hover {
+  background: #138496;
+}
+
+.delete-btn {
+  background: #dc3545;
+}
+
+.delete-btn:hover {
+  background: #c82333;
+}
+.task-actions select:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.delete-btn {
+  padding: 0.5rem;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #c82333;
+}

@@ -1,0 +1,27 @@
+.employees {
+  background: rgba(255,255,255,0.95);
+  border-radius: 14px;
+  border: 1px solid rgba(33, 37, 41, 0.12);
+  box-shadow: 0 10px 24px rgba(12, 35, 58, 0.12);
+  padding: 1.2rem;
+  max-width: 1100px;
+  margin: 0 auto 1.75rem;
+}
+
+.employees h1 {
+  margin-bottom: 1.25rem;
+  color: #1f2a43;
+}
+
+.employee-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.8rem;
+}
+
+@media (min-width: 900px) {
+  .employee-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+  }
+}

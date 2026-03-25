@@ -1,0 +1,63 @@
+.message-page {
+  max-width: 520px;
+  margin: 3rem auto;
+  padding: 2.25rem 2rem;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  border: 1px solid rgba(33, 37, 41, 0.1);
+  box-shadow: 0 12px 28px rgba(12, 35, 58, 0.1);
+}
+
+.message-page h1 {
+  margin: 0 0 0.75rem;
+  font-size: 1.75rem;
+  color: #1f2a43;
+}
+
+.message-page p {
+  margin: 0 0 1.5rem;
+  color: #4a5568;
+  line-height: 1.5;
+}
+
+.message-page .message-code {
+  display: block;
+  font-size: 3rem;
+  font-weight: 800;
+  color: #3d5a80;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.message-page .message-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.message-page .message-actions a {
+  display: inline-block;
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  background: #3d5a80;
+  color: #fff !important;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.message-page .message-actions a:hover {
+  background: #2c4260;
+  text-decoration: none;
+}
+
+.message-page .message-actions a.secondary {
+  background: transparent;
+  color: #3d5a80 !important;
+  border: 2px solid #3d5a80;
+}
+
+.message-page .message-actions a.secondary:hover {
+  background: rgba(61, 90, 128, 0.08);
+}

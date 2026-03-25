@@ -1,0 +1,103 @@
+.navbar {
+  background-color: #242b38;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,.15);
+}
+
+.navbar-brand a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.navbar-nav {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-nav li {
+  margin-left: 1rem;
+}
+
+.navbar-nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar-nav a:hover {
+  background-color: rgba(255,255,255,.1);
+}
+
+.navbar-nav .active a {
+  background-color: #4e68ff;
+  color: #fff;
+}
+
+.navbar-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.navbar-tool {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: white;
+  font-size: 0.9rem;
+}
+
+.navbar-tool-label {
+  opacity: 0.9;
+  font-weight: 600;
+}
+
+.navbar-tool select {
+  border-radius: 10px;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.92);
+  color: #111827;
+}
+
+.navbar-tool select:focus-visible {
+  outline: 3px solid rgba(78, 104, 255, 0.8);
+  outline-offset: 2px;
+}
+
+.theme-toggle {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.2s ease;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+body.theme-dark .navbar-tool select {
+  background-color: rgba(2, 6, 23, 0.85);
+  color: #e5e7eb;
+  border-color: rgba(255, 255, 255, 0.18);
+}

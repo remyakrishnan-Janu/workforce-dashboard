@@ -1,0 +1,52 @@
+.filter-panel {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 18px rgba(26, 34, 58, 0.12);
+  margin-bottom: 1rem;
+}
+
+.filter-panel h3 {
+  margin-top: 0;
+  color: #1f2a43;
+  margin-bottom: 1rem;
+}
+
+.filter-group {
+  margin-bottom: 1rem;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+  color: #4b586f;
+}
+
+.filter-group select {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #d6dbe8;
+  border-radius: 6px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.filter-group select:focus {
+  border-color: #4e68ff;
+  box-shadow: 0 0 0 3px rgba(78, 104, 255, 0.2);
+}
+
+.filter-group select:focus-visible {
+  outline: 3px solid rgba(78, 104, 255, 0.8);
+  outline-offset: 2px;
+}
+
+.filter-disabled {
+  display: block;
+  padding: 0.5rem;
+  border: 1px dashed #d6dbe8;
+  border-radius: 6px;
+  color: #6b7280;
+  font-size: 1rem;
+}

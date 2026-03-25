@@ -1,13 +1,130 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family: 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  color: #333;
+  background: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
 }
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Theme overrides (bonus: light/dark) */
+body.theme-dark {
+  background: radial-gradient(circle at top left, #0b1220 0%, #0a1a33 45%, #070a12 100%);
+  color: #e5e7eb;
+}
+
+body.theme-dark .navbar {
+  background-color: #0b1220;
+}
+
+body.theme-dark .navbar-brand a {
+  color: #fff;
+}
+
+body.theme-dark .navbar-nav a {
+  color: #e5e7eb;
+}
+
+body.theme-dark .navbar-nav .active a {
+  background-color: #4e68ff;
+  color: #fff;
+}
+
+body.theme-dark .container {
+  color: #e5e7eb;
+}
+
+body.theme-dark h1,
+body.theme-dark h2,
+body.theme-dark h3 {
+  color: #e5e7eb;
+}
+
+body.theme-dark p,
+body.theme-dark li,
+body.theme-dark label {
+  color: #cbd5e1;
+}
+
+body.theme-dark .employees {
+  background: rgba(2, 6, 23, 0.72);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+}
+
+body.theme-dark .chart-section,
+body.theme-dark .recent-activities {
+  background: rgba(2, 6, 23, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+body.theme-dark .dashboard-card,
+body.theme-dark .task-item,
+body.theme-dark .filter-panel,
+body.theme-dark .task-form,
+body.theme-dark .task-details,
+body.theme-dark .employee-details,
+body.theme-dark .activity-log {
+  background: rgba(2, 6, 23, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+body.theme-dark .bar-container {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+body.theme-dark .bar-label {
+  color: #cbd5e1;
+}
+
+body.theme-dark .bar-value {
+  color: #e5e7eb;
+}
+
+body.theme-dark input,
+body.theme-dark select,
+body.theme-dark textarea,
+body.theme-dark button {
+  background-color: rgba(2, 6, 23, 0.85);
+  color: #e5e7eb;
+}
+
+body.theme-dark a {
+  color: #93c5fd;
+}
+
+body.theme-dark .notification {
+  background: rgba(2, 6, 23, 0.86);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+body.theme-dark .notification-message {
+  color: #e5e7eb;
+}
+
+body.theme-dark .notification-dismiss {
+  color: #a3a3a3;
+}
+

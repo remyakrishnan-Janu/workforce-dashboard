@@ -1,0 +1,202 @@
+import { Employee, Task } from "../types";
+
+export const fetchEmployees = async (): Promise<Employee[]> => {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve([
+        {
+          id: 1,
+          name: "Abinash",
+          role: "Manager",
+          status: "Active",
+          profilePic: "https://i.pravatar.cc/120?img=3",
+          email: "abinash@company.com",
+          phone: "+1 555-0100",
+          department: "Operations",
+          location: "New York",
+        },
+        {
+          id: 2,
+          name: "Alice",
+          role: "Technician",
+          status: "Active",
+          profilePic: "https://i.pravatar.cc/120?img=5",
+          email: "alice@company.com",
+          phone: "+1 555-0101",
+          department: "Engineering",
+          location: "Seattle",
+        },
+        {
+          id: 3,
+          name: "Sara",
+          role: "Engineer",
+          status: "Active",
+          profilePic: "https://i.pravatar.cc/120?img=11",
+          email: "sara@company.com",
+          phone: "+1 555-0102",
+          department: "Engineering",
+          location: "Austin",
+        },
+        {
+          id: 4,
+          name: "David",
+          role: "Designer",
+          status: "Inactive",
+          profilePic: "https://i.pravatar.cc/120?img=12",
+          email: "david@company.com",
+          phone: "+1 555-0103",
+          department: "Design",
+          location: "Denver",
+        },
+        {
+          id: 5,
+          name: "Maya",
+          role: "QA",
+          status: "Active",
+          profilePic: "https://i.pravatar.cc/120?img=20",
+          email: "maya@company.com",
+          phone: "+1 555-0104",
+          department: "Quality",
+          location: "San Francisco",
+        },
+        {
+          id: 6,
+          name: "Sam",
+          role: "Support",
+          status: "Active",
+          profilePic: "https://i.pravatar.cc/120?img=14",
+          email: "sam@company.com",
+          phone: "+1 555-0105",
+          department: "Customer Success",
+          location: "Chicago",
+        }
+      ]);
+    }, 1000);
+  });
+};
+
+export const fetchTasks = async (): Promise<Task[]> => {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve([
+        {
+          id: 1,
+          title: "Fix Server",
+          description: "Fix downtime issue",
+          employeeId: 1,
+          status: "Pending",
+          priority: "High",
+          dueDate: "2026-03-25",
+        },
+        {
+          id: 2,
+          title: "Update API Docs",
+          description: "Refresh OpenAPI specification and examples",
+          employeeId: 2,
+          status: "In Progress",
+          priority: "Medium",
+          dueDate: "2026-03-28",
+        },
+        {
+          id: 3,
+          title: "Design New UI",
+          description: "Create design comps for mobile dashboard",
+          employeeId: 4,
+          status: "Pending",
+          priority: "Low",
+          dueDate: "2026-04-02",
+        },
+        {
+          id: 4,
+          title: "Test Security Patch",
+          description: "Verify authentication flow after patch",
+          employeeId: 3,
+          status: "In Progress",
+          priority: "High",
+          dueDate: "2026-03-27",
+        },
+        {
+          id: 5,
+          title: "Client Meeting",
+          description: "Prepare roadmap slides and demo",
+          employeeId: 5,
+          status: "Completed",
+          priority: "Medium",
+          dueDate: "2026-03-20",
+        },
+        {
+          id: 6,
+          title: "Fix Email Service",
+          description: "Resolve failed send events for premium users",
+          employeeId: 6,
+          status: "Pending",
+          priority: "High",
+          dueDate: "2026-03-26",
+        },
+        {
+          id: 7,
+          title: "Refactor Task List",
+          description: "Improve rendering and add virtualization",
+          employeeId: 1,
+          status: "In Progress",
+          priority: "Low",
+          dueDate: "2026-04-06",
+        },
+        {
+          id: 8,
+          title: "Onboard Intern",
+          description: "Set up dev environment and brief project goals",
+          employeeId: 2,
+          status: "Pending",
+          priority: "Medium",
+          dueDate: "2026-03-29",
+        },
+        {
+          id: 9,
+          title: "Migrate Database",
+          description: "Move analytics DB to the new cluster",
+          employeeId: 3,
+          status: "Pending",
+          priority: "High",
+          dueDate: "2026-04-05",
+        },
+        {
+          id: 10,
+          title: "QA Regression",
+          description: "Run full regression test against release candidate",
+          employeeId: 5,
+          status: "In Progress",
+          priority: "High",
+          dueDate: "2026-04-01",
+        },
+        {
+          id: 11,
+          title: "Implement Dark Mode",
+          description: "Add theme support and toggle to UI",
+          employeeId: 2,
+          status: "Pending",
+          priority: "Low",
+          dueDate: "2026-04-08",
+        },
+        {
+          id: 12,
+          title: "Audit Logs",
+          description: "Build audit log UI and backend endpoint",
+          employeeId: 1,
+          status: "Pending",
+          priority: "Medium",
+          dueDate: "2026-04-10",
+        },
+        {
+          id: 13,
+          title: "Fix Intermittent Crash",
+          description: "Investigate and fix app crash on signup",
+          employeeId: 6,
+          status: "Pending",
+          priority: "High",
+          dueDate: "2026-04-03",
+        },
+      ]);
+    }, 1000);
+  });
+};
